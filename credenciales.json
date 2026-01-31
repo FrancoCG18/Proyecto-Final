@@ -1,0 +1,41 @@
+[
+    {
+        "tipo": "email_auto",
+        "email": "CyyCpgtVkxLhWHiiTWoXT@gmail.com",
+        "dominio": "gmail.com"
+    },
+    {
+        "tipo": "email_manual",
+        "email": "francristobal@gmail.com",
+        "dominio": "gmail.com"
+    },
+    {
+        "tipo": "contrasena_auto",
+        "contrasena": "ebwiFZOA+ui-T9I|ny_F&",
+        "longitud": 21
+    },
+    {
+        "tipo": "contrasena_manual",
+        "contrasena": "Empan4d1ta.P4p1lit0"
+    },
+    {
+        "tipo": "contrasena_auto",
+        "contrasena": "U_dNos-Nq38vq2y15FQ&d",
+        "longitud": 21
+    },
+    {
+        "tipo": "contrasena_auto",
+        "contrasena": "eh9GMsENbqRSBdFJ3SS\u00bf&",
+        "longitud": 21
+    },
+    {
+        "tipo": "contrasena_auto",
+        "contrasena": "jgPl%mIRHS2GsNP5.0wPr",
+        "longitud": 21
+    },
+    {
+        "tipo": "contrasena_auto",
+        "contrasena": "S-ub-iFgxQJ\u00a15x%%mbWuP",
+        "longitud": 21
+    }
+]
